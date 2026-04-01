@@ -1,0 +1,12 @@
+# Source files (not for public release)
+soul_1A.egg
+PRD.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
